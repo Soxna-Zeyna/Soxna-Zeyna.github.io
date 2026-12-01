@@ -4,12 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Seynabou Diouf | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="navbar">
-    <span class="logo">Seynabou Diouf</span>
+    <a class="logo" href="#accueil">Seynabou Diouf</a>
     <nav>
       <a href="#accueil">Accueil</a>
       <a href="#apropos">À propos</a>
@@ -22,88 +25,118 @@
 
   <main>
 
+    <!-- ACCUEIL -->
     <section id="accueil" class="hero">
+      <p class="surtitre">Master 1 Sécurité des Systèmes d'Information</p>
       <h1>Seynabou Diouf</h1>
-      <p class="titre">Étudiante en Master 1 Sécurité des Systèmes d'Information</p>
-      <p class="sous-titre">Réseaux &amp; Cybersécurité</p>
+      <p class="hero-titre">Réseaux &amp; Cybersécurité</p>
+      <p class="hero-desc">
+        Je conçois, configure et sécurise des infrastructures réseaux et systèmes,
+        et je développe des outils de détection des menaces.
+      </p>
       <div class="boutons">
         <a class="bouton" href="#projets">Voir mes projets</a>
         <a class="bouton bouton-contour" href="CV_Seynabou_Diouf.pdf" download>Télécharger mon CV</a>
       </div>
     </section>
 
+    <!-- A PROPOS -->
     <section id="apropos" class="section">
       <h2>À propos</h2>
-      <p>
-        Étudiante en Master 1 Sécurité des Systèmes d'Information à l'École supérieure polytechnique de Dakar,
-        titulaire d'une Licence en Systèmes, Réseaux et Télécommunications. Je m'intéresse à la sécurité des réseaux,
-        à l'administration des systèmes et à la cybersécurité. J'ai mis en place un pare-feu pfSense avec IDS/IPS,
-        un serveur de téléphonie Asterisk intégré à OpenLDAP, Kerberos et FreeRADIUS, et contribué à une plateforme
-        documentaire nationale basée sur DSpace. Rigoureuse, autonome et curieuse, je développe mes compétences
-        à travers des projets pratiques individuels et collaboratifs.
-      </p>
+      <div class="bloc-texte">
+        <p>
+          Étudiante en Master 1 Sécurité des Systèmes d'Information à l'École supérieure polytechnique de Dakar,
+          titulaire d'une Licence en Systèmes, Réseaux et Télécommunications. Je m'intéresse à la sécurité des réseaux,
+          à l'administration des systèmes et à la cybersécurité.
+        </p>
+        <p>
+          J'ai mis en place un pare-feu pfSense avec IDS/IPS, un serveur de téléphonie Asterisk intégré à OpenLDAP,
+          Kerberos et FreeRADIUS, et contribué à une plateforme documentaire nationale basée sur DSpace.
+          Rigoureuse, autonome et curieuse, je développe mes compétences à travers des projets pratiques
+          individuels et collaboratifs.
+        </p>
+      </div>
     </section>
 
-    <section id="competences" class="section section-gris">
+    <!-- COMPETENCES -->
+    <section id="competences" class="section section-alt">
       <h2>Compétences</h2>
       <div class="grille">
+
         <div class="carte">
           <h3>Réseaux</h3>
           <p>Routage et commutation, RIP, OSPF, BGP, VLAN, NAT, Cisco Packet Tracer, GNS3, Wireshark</p>
         </div>
+
         <div class="carte">
           <h3>Cybersécurité</h3>
-          <p>pfSense, IDS/IPS, Snort, Suricata, analyse de sécurité, bases de cryptographie</p>
+          <p>pfSense, IDS/IPS, Snort, Suricata, analyse de sécurité, cryptographie, détection d'hameçonnage</p>
         </div>
+
         <div class="carte">
           <h3>Systèmes</h3>
           <p>Linux (Ubuntu, Kali Linux), Windows, VirtualBox</p>
         </div>
+
         <div class="carte">
           <h3>Téléphonie et authentification</h3>
           <p>Asterisk, SIP, OpenLDAP, Kerberos, FreeRADIUS</p>
         </div>
+
         <div class="carte">
           <h3>Développement et données</h3>
-          <p>Python, scikit-learn, Streamlit, HTML, CSS</p>
+          <p>Python, Flask, scikit-learn, Streamlit, Git et GitHub, HTML, CSS</p>
         </div>
+
         <div class="carte">
           <h3>Gestion documentaire</h3>
           <p>DSpace</p>
         </div>
+
       </div>
     </section>
 
+    <!-- PROJETS -->
     <section id="projets" class="section">
       <h2>Projets</h2>
       <div class="grille">
 
-        <div class="carte">
+        <!-- CyberAI -->
+        <div class="carte carte-large">
+          <p class="meta">Projet personnel · Décembre 2026</p>
           <h3>CyberAI : détection intelligente des cybermenaces par apprentissage automatique</h3>
-          <p class="meta">Projet personnel | Décembre 2026</p>
           <ul>
             <li>Classification du trafic réseau (normal ou suspect) sur le jeu de données NSL-KDD</li>
-            <li>Combinaison d'un Random Forest et d'un Isolation Forest en un modèle hybride (F1-score de 0,834, précision de 0,927)</li>
+            <li>Combinaison d'un Random Forest et d'un Isolation Forest en un modèle hybride</li>
             <li>Mise en ligne d'un tableau de bord interactif avec Python, scikit-learn et Streamlit</li>
           </ul>
+          <p class="resultats">Résultats : F1-score 0,834 · Précision 0,927 · Rappel 0,758</p>
           <div class="liens">
-            <a class="lien-carte" href="https://cyberai-seynabou.streamlit.app" target="_blank" rel="noopener">Application en ligne</a>
-            <a class="lien-carte" href="https://github.com/Soxna-Zeyna/cyberai" target="_blank" rel="noopener">Code source</a>
+            <a class="bouton-lien" href="https://cyberai-seynabou.streamlit.app" target="_blank" rel="noopener">Application en ligne</a>
+            <a class="bouton-lien bouton-lien-contour" href="https://github.com/Soxna-Zeyna/cyberai" target="_blank" rel="noopener">Code source</a>
           </div>
         </div>
 
-        <div class="carte">
-          <h3>Détecteur de liens frauduleux</h3>
-          <p class="meta">Projet personnel | Novembre 2026</p>
+        <!-- Detecteur de liens suspects -->
+        <div class="carte carte-large">
+          <p class="meta">Projet personnel · 28 et 29 novembre 2026</p>
+          <h3>Détecteur de liens suspects : un outil qui repère les arnaques sans ouvrir le lien</h3>
           <ul>
-            <li>Outil développé en Python</li>
-            <li>Analyse des caractéristiques des liens pour repérer des indicateurs d'arnaque</li>
+            <li>Moteur d'analyse à cinq couches : forme du lien, imitation de marques, mots suspects, âge du domaine et réputation Google Safe Browsing</li>
+            <li>Score de risque de 0 à 100 avec explication de chaque signal détecté</li>
+            <li>Site web développé avec Python et Flask, publié sur GitHub et hébergé gratuitement sur Render</li>
+            <li>Clé API protégée, aucun lien ouvert, respect de la vie privée des utilisateurs</li>
           </ul>
+          <div class="liens">
+            <a class="bouton-lien" href="https://detecteur-arnaques-pkal.onrender.com" target="_blank" rel="noopener">Site en ligne</a>
+            <a class="bouton-lien bouton-lien-contour" href="https://github.com/Soxna-Zeyna/detecteur-arnaques" target="_blank" rel="noopener">Code source</a>
+          </div>
+          <p class="note">Hébergement gratuit : le site peut mettre environ une minute à se réveiller à la première visite.</p>
         </div>
 
         <div class="carte">
+          <p class="meta">Stage · Juin–juillet 2025 · ATECH-CYBERSECURITY, ESP Dakar</p>
           <h3>Système de détection d'intrusion et pare-feu adaptatif</h3>
-          <p class="meta">ATECH-CYBERSECURITY, ESP Dakar | Juin–juillet 2025</p>
           <ul>
             <li>Mise en place d'un pare-feu basé sur pfSense</li>
             <li>Configuration d'un IDS/IPS pour détecter et prévenir les attaques</li>
@@ -112,8 +145,8 @@
         </div>
 
         <div class="carte">
+          <p class="meta">Projet académique · Avril–mai 2025 · ESP Dakar</p>
           <h3>Téléphonie d'entreprise avec Asterisk</h3>
-          <p class="meta">Projet académique, ESP Dakar | Avril–mai 2025</p>
           <ul>
             <li>Mise en place d'un serveur Asterisk pour la téléphonie IP</li>
             <li>Intégration avec OpenLDAP, Kerberos et FreeRADIUS</li>
@@ -122,8 +155,8 @@
         </div>
 
         <div class="carte">
+          <p class="meta">Stage · Juin–juillet 2026 · ISFAD-UCAD</p>
           <h3>Plateforme documentaire nationale basée sur DSpace</h3>
-          <p class="meta">ISFAD-UCAD | Juin–juillet 2026</p>
           <ul>
             <li>Participation à la conception de la plateforme</li>
             <li>Centralisation, organisation et consultation de ressources documentaires</li>
@@ -133,38 +166,46 @@
       </div>
     </section>
 
-    <section id="parcours" class="section section-gris">
+    <!-- PARCOURS -->
+    <section id="parcours" class="section section-alt">
       <h2>Parcours</h2>
-      <div class="ligne">
-        <div class="etape">
-          <span class="annee">En cours</span>
-          <p>Master 1 Sécurité des Systèmes d'Information, École supérieure polytechnique, Dakar</p>
+      <div class="liste-parcours">
+        <div class="item">
+          <p class="annee">En cours</p>
+          <h3>Master 1 Sécurité des Systèmes d'Information</h3>
+          <p>École supérieure polytechnique, Dakar</p>
         </div>
-        <div class="etape">
-          <span class="annee">2026</span>
-          <p>Licence en Systèmes, Réseaux et Télécommunications, École supérieure polytechnique, Dakar</p>
+        <div class="item">
+          <p class="annee">2026</p>
+          <h3>Licence en Systèmes, Réseaux et Télécommunications</h3>
+          <p>École supérieure polytechnique, Dakar</p>
         </div>
-        <div class="etape">
-          <span class="annee">2025</span>
-          <p>Diplôme supérieur de technologie (DST 2) en Télécommunications, École supérieure polytechnique, Dakar</p>
+        <div class="item">
+          <p class="annee">2025</p>
+          <h3>Diplôme supérieur de technologie (DST 2) en Télécommunications</h3>
+          <p>École supérieure polytechnique, Dakar</p>
         </div>
-        <div class="etape">
-          <span class="annee">2025</span>
-          <p>Certificat d'achèvement, Cisco Networking Academy</p>
+        <div class="item">
+          <p class="annee">2025</p>
+          <h3>Certificat d'achèvement</h3>
+          <p>Cisco Networking Academy</p>
         </div>
-        <div class="etape">
-          <span class="annee">2024</span>
-          <p>Diplôme supérieur de technologie (DST 1) en Télécommunications, École supérieure polytechnique, Dakar</p>
+        <div class="item">
+          <p class="annee">2024</p>
+          <h3>Diplôme supérieur de technologie (DST 1) en Télécommunications</h3>
+          <p>École supérieure polytechnique, Dakar</p>
         </div>
       </div>
-      <h3 class="sous-titre-section">Langues</h3>
-      <p>Français : bon niveau | Wolof : bon niveau | Sérère : très bon niveau | Anglais : notions de base</p>
+
+      <h3 class="sous-titre">Langues</h3>
+      <p class="langues">Français : bon niveau · Wolof : bon niveau · Sérère : très bon niveau · Anglais : notions de base</p>
     </section>
 
+    <!-- CONTACT -->
     <section id="contact" class="section">
       <h2>Contact</h2>
-      <p>Pour échanger avec moi :</p>
-      <a class="bouton bouton-sombre" href="mailto:dioufseynabou1608@gmail.com">dioufseynabou1608@gmail.com</a>
+      <p class="contact-texte">Pour échanger avec moi :</p>
+      <a class="bouton" href="mailto:dioufseynabou1608@gmail.com">dioufseynabou1608@gmail.com</a>
     </section>
 
   </main>
